@@ -47,7 +47,7 @@
   },
   "dependencies": {
     "@contentstack/app-sdk": "^2.3.2",
-    "html-react-parser": "^5.2.6",
+    "html-react-parser": "^6.1.13",
     "jotai": "^2.15.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
